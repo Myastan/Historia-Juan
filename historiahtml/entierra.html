@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Susurro de Juan - Historia Interactiva</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="background cementerio-bg" aria-hidden="true"></div>
+    
+    <header>
+        <nav>
+            <h1>La muerte de mi vecino Juan</h1>
+            <p class="author">Por: <strong>Fernando Llàcer Quilis</strong></p>
+            <div class="selection-badge danger">
+                <h2>¡HAS DECIDIDO ENTERRARLO!</h2>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <article class="puzzle-container">
+            <p>
+                Tienes un problemón. Volver a ver el cuerpo y ocultar tus huellas te ha provocado un 
+                <strong>trauma gordísimo</strong>. Estás empezando a escuchar voces: es Juan dándote 
+                instrucciones (no muy amistosamente). 
+            </p>
+            
+            <p>No escuchas con claridad, pero tras días de acecho, logras descifrar su código:</p>
+            
+            <ul class="legend">
+                <li><svg class="icon icon-pacman" aria-hidden="true"><use xlink:href="#icon-pacman"></use></svg> vale <strong>1</strong></li>
+                <li><svg class="icon icon-tongue" aria-hidden="true"><use xlink:href="#icon-tongue"></use></svg> vale <strong>2</strong></li>
+                <li><svg class="icon icon-dice" aria-hidden="true"><use xlink:href="#icon-dice"></use></svg> vale <strong>3</strong></li>
+            </ul>
+
+            <blockquote class="instructions">
+                "Las posiciones son importantes. Empieza por la posición 1 y multiplica el valor del símbolo por su número de orden, luego súmalos todos."
+            </blockquote>
+
+            <p class="formula">
+                Deducción: $\sum (\text{valor} \times \text{posición})$
+            </p>
+
+            <div class="answer-grid">
+                <a href="./ganador.html" class="btn btn-choice">47</a>
+                <a href="./perdido.html" class="btn btn-choice">12</a>
+                <a href="./perdido.html" class="btn btn-choice">32</a>
+                <a href="./perdido.html" class="btn btn-choice">19</a>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="cipher-bar">
+            <span class="pos">1</span><svg class="icon icon-pacman"><use xlink:href="#icon-pacman"></use></svg>
+            <span class="pos">2</span><svg class="icon icon-tongue"><use xlink:href="#icon-tongue"></use></svg>
+            <span class="pos">3</span><svg class="icon icon-tongue"><use xlink:href="#icon-tongue"></use></svg>
+            <span class="pos">4</span><svg class="icon icon-tongue"><use xlink:href="#icon-tongue"></use></svg>
+            <span class="pos">5</span><svg class="icon icon-tongue"><use xlink:href="#icon-tongue"></use></svg>
+            <span class="pos">6</span><svg class="icon icon-dice"><use xlink:href="#icon-dice"></use></svg>
+        </div>
+    </footer>
+</body>
+</html>
